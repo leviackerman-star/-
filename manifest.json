@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "极简剪藏笔记",
+  "version": "1.0",
+  "description": "选中文字一键保存，替代微信传输助手",
+  "permissions": ["contextMenus", "storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "查看笔记"
+  },
+  "commands": {
+    "save-note": {
+      "suggested_key": {
+        "default": "Alt+S"
+      },
+      "description": "保存选中文字"
+    }
+  }
+}
